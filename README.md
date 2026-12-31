@@ -100,8 +100,10 @@ Before LLMs, I worked in machine learning, computer vision and IoT, including on
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" />
   <img src="./assets/badge-openai.svg" alt="OpenAI" />
+  <img src="./assets/badge-azure-openai.svg" alt="Azure OpenAI" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/vLLM-EE4C2C?style=flat-square&logo=vllm&logoColor=white" alt="vLLM" />
+  <img src="https://img.shields.io/badge/LiteLLM-0F766E?style=flat-square&logoColor=white" alt="LiteLLM" />
   <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
   <img src="https://img.shields.io/badge/Prompt_Engineering-6366F1?style=flat-square&logoColor=white" alt="Prompt Engineering" />
 </p>
@@ -110,6 +112,8 @@ Before LLMs, I worked in machine learning, computer vision and IoT, including on
 
 <p>
   <img src="./assets/badge-azure.svg" alt="Azure" />
+  <img src="./assets/badge-aks.svg" alt="Azure Kubernetes Service (AKS)" />
+  <img src="./assets/badge-acr.svg" alt="Azure Container Registry (ACR)" />
   <img src="./assets/badge-aws.svg" alt="AWS" />
   <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
