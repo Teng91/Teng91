@@ -13,20 +13,20 @@
 
 ## 👋 About Me
 
-I'm an **Assistant Manager at SinoPac Securities**, where I develop the company's **internal LLM platform**. I did similar work as a **Senior AI Engineer at Pegatron**; the new part is that I now **build the cloud services** as well.
+I'm an **Assistant Manager at SinoPac Securities**, where I develop the company's internal LLM platform **in the cloud**. Before that, as a **Senior AI Engineer at Pegatron**, I developed an internal LLM platform that ran **on-premises**.
 
 My engineering path began with **image processing, machine learning, Raspberry Pi, and medical informatics**. It later expanded into **IoT/cloud data integration and backend APIs**, and now centers on enterprise LLM platforms and reusable AI tooling.
 
 - 🤖 **Agentic AI Systems** — Building tool-using workflows, MCP integrations, and multi-step AI applications.
 - 📚 **Knowledge & Document Intelligence** — Designing hybrid retrieval and RAG pipelines for enterprise information.
 - ⚙️ **AI Backend Engineering** — Developing reusable Python SDKs and FastAPI services for production workloads.
-- ☁️ **Cloud & Delivery** — Building on **Azure** at work and on **AWS** and **GCP** in my own time, plus containerized services and self-hosted models.
+- ☁️ **Cloud & Delivery** — Running containerized AI services and LLMs both **on-premises** and in the cloud (**Azure**, **AWS**, **GCP**).
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
 ## 🧩 What I Build
 
-<img width="100%" src="./assets/platform.svg" alt="Teams and apps use AI agents, MCP tools and RAG, which run on FastAPI services and model serving, on top of Azure (at work), AWS and GCP (self-driven)" />
+<img width="100%" src="./assets/platform.svg" alt="Teams and apps use AI agents, MCP tools and RAG, which run on FastAPI services and model serving, on top of Azure, AWS and GCP" />
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
@@ -37,11 +37,11 @@ My engineering path began with **image processing, machine learning, Raspberry P
 <table>
 <tr>
   <td valign="top" width="190"><b>Nov 2026 – Present</b><br/><sub>Taipei, Taiwan · On-site</sub></td>
-  <td><b>Assistant Manager</b><br/><a href="https://www.sinotrade.com.tw/"><b>SinoPac Securities</b></a> · Full-time<br/><sub>Developing the internal LLM platform and building its cloud services, mainly on Azure.</sub></td>
+  <td><b>Assistant Manager</b><br/><a href="https://www.sinotrade.com.tw/"><b>SinoPac Securities</b></a> · Full-time<br/><sub>Developing the cloud-based internal LLM platform, mainly on Azure.</sub></td>
 </tr>
 <tr>
   <td valign="top"><b>Jul 2026 – Oct 2026</b><br/><sub>Taipei, Taiwan · On-site</sub></td>
-  <td><b>Senior AI Engineer</b><br/><a href="https://www.pegatroncorp.com/"><b>Pegatron</b></a> · Full-time<br/><sub>Developed the internal LLM platform.</sub></td>
+  <td><b>Senior AI Engineer</b><br/><a href="https://www.pegatroncorp.com/"><b>Pegatron</b></a> · Full-time<br/><sub>Developed the on-premises internal LLM platform.</sub></td>
 </tr>
 <tr>
   <td valign="top"><b>May 2025 – Jun 2026</b><br/><sub>Taipei, Taiwan · On-site</sub></td>
