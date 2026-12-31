@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 110" width="880" height="110" aria-hidden="true">
+  <defs><linearGradient id="w" gradientUnits="userSpaceOnUse" x1="0" x2="1760" y1="0" y2="0"><stop offset="0" stop-color="#7C3AED"/><stop offset=".25" stop-color="#2563EB"/><stop offset=".5" stop-color="#7C3AED"/><stop offset=".75" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+  <clipPath id="c"><path d="M0 0H880V92a18 18 0 0 1-18 18H18a18 18 0 0 1-18-18Z"/></clipPath></defs>
+  <style>
+    path.w { fill: url(#w); animation: slide 14s linear infinite }
+    .w2 { animation-duration: 20s !important; animation-direction: reverse !important }
+    .w3 { animation-duration: 9s !important }
+    @keyframes slide { to { transform: translateX(-880px) } }
+    @media (prefers-reduced-motion: reduce) { path.w { animation: none !important } }
+  </style>
+  <g clip-path="url(#c)">
+    <path class="w" opacity=".3" d="M0 38C110 12 110 12 220 38S330 64 440 38C550 12 550 12 660 38S770 64 880 38C990 12 990 12 1100 38S1210 64 1320 38C1430 12 1430 12 1540 38S1650 64 1760 38V120H0Z"/>
+    <path class="w w2" opacity=".5" d="M0 54C55 32 55 32 110 54S165 76 220 54C275 32 275 32 330 54S385 76 440 54C495 32 495 32 550 54S605 76 660 54C715 32 715 32 770 54S825 76 880 54C935 32 935 32 990 54S1045 76 1100 54C1155 32 1155 32 1210 54S1265 76 1320 54C1375 32 1375 32 1430 54S1485 76 1540 54C1595 32 1595 32 1650 54S1705 76 1760 54V120H0Z"/>
+    <path class="w w3" d="M0 72C110 56 110 56 220 72S330 88 440 72C550 56 550 56 660 72S770 88 880 72C990 56 990 56 1100 72S1210 88 1320 72C1430 56 1430 56 1540 72S1650 88 1760 72V120H0Z"/>
+  </g>
+</svg>

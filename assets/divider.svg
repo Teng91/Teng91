@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 14" width="880" height="14" aria-hidden="true">
+  <defs>
+    <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#7C3AED" stop-opacity="0"/><stop offset=".3" stop-color="#7C3AED"/><stop offset=".7" stop-color="#06B6D4"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></linearGradient>
+    <radialGradient id="g"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .beam { animation: run 5s ease-in-out infinite alternate }
+    @keyframes run { from { transform: translateX(120px) } to { transform: translateX(760px) } }
+    @media (prefers-reduced-motion: reduce) { .beam { display: none } }
+  </style>
+  <rect y="6" width="880" height="2" fill="url(#l)"/>
+  <ellipse class="beam" cy="7" rx="70" ry="6" fill="url(#g)"/>
+</svg>
