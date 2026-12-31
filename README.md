@@ -105,7 +105,6 @@ Before LLMs, I worked in machine learning, computer vision and IoT, including on
   <img src="https://img.shields.io/badge/vLLM-EE4C2C?style=flat-square&logo=vllm&logoColor=white" alt="vLLM" />
   <img src="https://img.shields.io/badge/LiteLLM-0F766E?style=flat-square&logoColor=white" alt="LiteLLM" />
   <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-6366F1?style=flat-square&logoColor=white" alt="Prompt Engineering" />
 </p>
 
 #### ☁️ &nbsp;Cloud · Infrastructure
