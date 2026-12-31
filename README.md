@@ -1,6 +1,6 @@
 <!-- =========================== HERO =========================== -->
 <a href="https://github.com/Teng91">
-  <img width="100%" src="./assets/hero.svg" alt="Joy Teng, Assistant Manager at SinoPac Securities, building internal LLM platforms" />
+  <img width="100%" src="./assets/banner.svg" alt="Joy Teng, Assistant Manager at SinoPac Securities, building internal LLM platforms" />
 </a>
 
 <p align="center">
@@ -13,20 +13,22 @@
 
 ## 👋 About Me
 
-I'm an **Assistant Manager at SinoPac Securities**, where I develop the company's internal LLM platform **in the cloud**. Before that, as a **Senior AI Engineer at Pegatron**, I developed an internal LLM platform that ran **on-premises**.
+**I build enterprise LLM platforms: the agents, retrieval, APIs and infrastructure that put large language models to work inside a company.**
 
-My engineering path began with **image processing, machine learning, Raspberry Pi, and medical informatics**. It later expanded into **IoT/cloud data integration and backend APIs**, and now centers on enterprise LLM platforms and reusable AI tooling.
+At **SinoPac Securities**, I develop the internal LLM platform **in the cloud**. Before that, at **Pegatron**, I developed one that ran **on-premises**.
 
-- 🤖 **Agentic AI Systems** — Building tool-using workflows, MCP integrations, and multi-step AI applications.
-- 📚 **Knowledge & Document Intelligence** — Designing hybrid retrieval and RAG pipelines for enterprise information.
-- ⚙️ **AI Backend Engineering** — Developing reusable Python SDKs and FastAPI services for production workloads.
-- ☁️ **Cloud & Delivery** — Running containerized AI services and LLMs both **on-premises** and in the cloud (**Azure**, **AWS**, **GCP**).
+- 🤖 **Agentic AI:** multi-step agents and tool-using workflows, integrated through MCP
+- 📚 **Enterprise RAG:** hybrid retrieval over company documents and knowledge
+- ⚙️ **Backend:** production FastAPI services and reusable Python SDKs
+- ☁️ **Deployment:** containerized services and LLMs, on-premises or on Azure, AWS and GCP
+
+Before LLMs, I worked in machine learning, computer vision and IoT, including on the R&D team behind an [award-winning crop pest monitoring system](#-honors--awards).
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
 ## 🧩 What I Build
 
-<img width="100%" src="./assets/platform.svg" alt="Teams and apps use AI agents, MCP tools and RAG, which run on FastAPI services and model serving, on top of Azure, AWS and GCP" />
+<img width="100%" src="./assets/llm-platform.svg" alt="An enterprise LLM platform with AI agents, MCP tools and RAG, running on FastAPI services and model serving, on top of Azure, AWS and GCP" />
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
@@ -98,8 +100,21 @@ My engineering path began with **image processing, machine learning, Raspberry P
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" />
   <img src="./assets/badge-openai.svg" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/vLLM-EE4C2C?style=flat-square&logo=vllm&logoColor=white" alt="vLLM" />
+  <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
   <img src="https://img.shields.io/badge/Prompt_Engineering-6366F1?style=flat-square&logoColor=white" alt="Prompt Engineering" />
+</p>
+
+#### ☁️ &nbsp;Cloud · Infrastructure
+
+<p>
+  <img src="./assets/badge-azure.svg" alt="Azure" />
+  <img src="./assets/badge-aws.svg" alt="AWS" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
 #### 🌐 &nbsp;Backend · Data
@@ -107,6 +122,10 @@ My engineering path began with **image processing, machine learning, Raspberry P
 <p>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
+  <img src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white" alt="uv" />
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
 </p>
@@ -118,22 +137,6 @@ My engineering path began with **image processing, machine learning, Raspberry P
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
   <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&logoColor=white" alt="YOLO" />
-</p>
-
-#### ☁️ &nbsp;Cloud
-
-<p>
-  <img src="./assets/badge-azure.svg" alt="Azure" />
-  <img src="./assets/badge-aws.svg" alt="AWS" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-</p>
-
-#### 🚀 &nbsp;Infrastructure · Delivery
-
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
 <img width="100%" src="./assets/divider.svg" alt="" />
